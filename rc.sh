@@ -409,9 +409,8 @@ alias cdlenv='cd /ext/__/@lib/perl-aion-env'
 # cdlemit - cd to perl-aion-emitter
 alias cdlemit='cd /ext/__/@lib/perl-aion-emitter'
 
-# cdly - cd to perl-aion-aya
-alias cdly='cd /ext/__/@lib/perl-aion-aya'
-
+# cdlp - cd to perl-aion-pleroma
+alias cdlp='cd /ext/__/@lib/perl-aion-pleroma'
 
 # cdly - cd to perl-aion-aya
 alias cdly='cd /ext/__/@lib/perl-aion-aya'
@@ -426,16 +425,16 @@ alias 'cdlf=cd /ext/__/@lib/perl-aion-format'
 alias 'cdlfs=cd /ext/__/@lib/perl-aion-fs'
 
 # cdlq - cd to perl-aion-query
-alias 'cdlq=cd /ext/__/@lib/perl-aion-query'
+alias 'cdlq=cd /ext/__/@lib2/perl-aion-query'
 
 # cdlr - cd to perl-aion-run
 alias 'cdlr=cd /ext/__/@lib/perl-aion-run'
 
 # cdls - cd to perl-aion-sige
-alias 'cdls=cd /ext/__/@lib/perl-aion-sige'
+alias 'cdls=cd /ext/__/@lib2/perl-aion-sige'
 
 # cdlsp - cd to perl-aion-spirit
-alias 'cdlsp=cd /ext/__/@lib/perl-aion-spirit'
+alias 'cdlsp=cd /ext/__/@lib2/perl-aion-spirit'
 
 # cdlsu - cd to perl-aion-surf
 alias 'cdlsu=cd /ext/__/@lib/perl-aion-surf'
